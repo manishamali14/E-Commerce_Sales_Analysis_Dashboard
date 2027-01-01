@@ -4,6 +4,8 @@ This is the Power BI dashboard for my EDA project on Amazon India apparel sales 
 
 Notebook: [Open in Google Colab](https://colab.research.google.com/drive/1mADWL0uNRAuQhy9xBxRrLk4fdxeAZDeL)
 
+Video presentation: [Watch on Google Drive](https://drive.google.com/file/d/1vntcKldosjNyuaGuyvzHq00mV0ejWAa4/view?usp=sharing)
+
 ## Files
 
 * **Manisha_test.pbix:** the Power BI dashboard
